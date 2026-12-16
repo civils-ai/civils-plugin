@@ -1,0 +1,12 @@
+{
+  "name": "civils-ai",
+  "owner": { "name": "Civils.ai" },
+  "description": "Civils.ai plugins for AI agents",
+  "plugins": [
+    {
+      "name": "civils-ai",
+      "source": "./",
+      "description": "Search and cite codes of practice and engineering documents with the Civils.ai MCP server and skill"
+    }
+  ]
+}
