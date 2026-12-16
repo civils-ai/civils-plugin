@@ -1,0 +1,7 @@
+{
+  "name": "civils-ai",
+  "version": "1.0.0",
+  "description": "Search and cite codes of practice and engineering documents with the Civils.ai MCP server and skill",
+  "author": { "name": "Civils.ai" },
+  "homepage": "https://civils.ai/docs/mcp"
+}
